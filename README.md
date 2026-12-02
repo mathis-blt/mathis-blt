@@ -5,7 +5,7 @@ Student at 42 School (Lyon) | Bachelor-equivalent Degree (RNCP Level 6 — *Soft
 
 ---
 
-## About me
+## 🗣️ About me
 
 Following a Bachelor’s degree in 2D Animation, I am currently transitioning into software development. Alongside my studies, I have been actively involved in community-driven initiatives that foster human connection—including a student food collective providing at-cost meals and leading a craft club focused on hands-on, creative projects. I am now seeking an internship or work-study opportunity (alternance) in software development, web engineering, or infrastructure.
 
