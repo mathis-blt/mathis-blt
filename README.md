@@ -5,7 +5,7 @@ Student at 42 School (Lyon) | Bachelor-equivalent Degree (RNCP Level 6 — *Soft
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
 - **Languages:** C, C++, Go, JavaScript, HTML/CSS
 - **Systems & Infrastructure:** Linux (Ubuntu), Docker, Docker Compose, NGINX, Bash, POSIX
@@ -14,24 +14,24 @@ Student at 42 School (Lyon) | Bachelor-equivalent Degree (RNCP Level 6 — *Soft
 
 ---
 
-## ⚡ Key Projects (42 School)
+## 🦅 Key Projects (42 School)
 
-### 🦅 [ft_transcendence](https://github.com/Pulse-rar/ft_transcendence)
+### 🌲 [ft_transcendence](https://github.com/Pulse-rar/ft_transcendence)
 *Web Application & REST API*
 - Designed the backend architecture using **Go (Gin Framework)** with a **PostgreSQL** database.
 - Implemented **OAuth2** authentication (42 API) and full containerization via **Docker Compose**.
 
-### 🐦‍⬛ [Inception](https://github.com/mathis-blt/Inception)
+### 🌲 [Inception](https://github.com/mathis-blt/Inception)
 *Network Infrastructure & Docker Containerization*
 - Deployed a complete and secure system infrastructure on **Linux** using **Docker Compose**.
 - Configured **NGINX (TLS/SSL)**, **WordPress (FastCGI)**, and **MariaDB** within isolated containers.
 
-### 🦉 [Minishell](https://github.com/mathis-blt/minishell)
+### 🌲 [Minishell](https://github.com/mathis-blt/minishell)
 *System Architecture & Unix Shell*
 - Rebuilt a POSIX-compliant command interpreter in **C**.
 - Handled process execution (`fork`, `execve`), memory management, pipes, redirections, and system signals.
 
-### 🦆 [CPP Modules](https://github.com/mathis-blt/cpp-modules)
+### 🌲 [CPP Modules](https://github.com/mathis-blt/cpp-modules)
 *Object-Oriented Programming*
 - Intensive project series focused on **C++ (C++98 / C++11)** concepts.
 - Applied STL containers, operator overloading, polymorphism, and strict memory allocation rules.
